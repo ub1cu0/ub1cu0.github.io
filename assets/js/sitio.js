@@ -147,10 +147,9 @@
      Suena desde el reproductor de YouTube, escondido. No se guarda el fichero
      aqui, asi que la reproduccion sigue contando en el video original.
 
-     Los navegadores no dejan que empiece sola con sonido hasta que la persona
-     toca algo en la pagina, asi que se intenta y, si no arranca, se queda a la
-     espera del primer clic. La eleccion y el segundo por el que iba se guardan,
-     para que al cambiar de pagina siga por donde estaba. */
+     No empieza sola nunca: solo suena cuando se pulsa el altavoz. El segundo
+     por el que iba se guarda, para que al volver a pulsarlo en otra visita siga
+     por donde estaba. */
   var boton = document.getElementById('musica');
   if (boton && window.YT !== null) {
     var VIDEO = boton.dataset.video;
@@ -161,7 +160,7 @@
     var leer = function (k, d) { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
     var guardar = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
 
-    var quiere = leer('musica', 'si') === 'si';   // de serie, sonando
+    var quiere = false;   // de serie, callada: la enciende el clic en el altavoz
     var mudo = false;
     /* Copia el fotograma que se este viendo del gif a un canvas, para poder
        enseñarlo quieto mientras la musica esta parada. */
@@ -253,7 +252,6 @@
       // si suena en silencio, el boton esta apagado y lo que toca es oirla
       var sonando = player.getPlayerState() === 1 && !mudo;
       quiere = !sonando;
-      guardar('musica', quiere ? 'si' : 'no');
       if (quiere) {
         if (mudo) { suena(); mudo = false; pinta(true); }
         else intenta();
