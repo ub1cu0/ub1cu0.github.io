@@ -1016,7 +1016,7 @@ function build() {
      /en/proyectos/<nombre>/ y las dos se enlazan entre ellas. En el sitio viejo
      queda un desvio. */
   for (const [t, nombre] of [['shellcrafter', 'ShellCrafter'], ['endian', 'Endian Converter'],
-                             ['badchartsunami', 'BadCharTsunami']]) {
+                             ['badchartsunami', 'BadCharTsunami'], ['gadgetscanner', 'GadgetScanner']]) {
     const base = join(DIST, 'assets/proyectos', t);
     const tieneEn = existsSync(join(base, 'index.en.html'));
 

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-layout="clasico" data-bg="foto" data-pal="estandar" data-grad="azul">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GadgetScanner — ub1cu0</title>
+  <meta name="description"
+    content="Paste the output of ROPgadget, rp++, ropper or mona and filter the gadgets like a Ctrl+F: whatever does not match disappears, with common pwn situations built in and a bad char filter.">
+  <link rel="stylesheet" href="/assets/css/lab95.css">
+  <link rel="stylesheet" href="/assets/css/lab95-variantes.css">
+  <link rel="stylesheet" href="/assets/css/lab95-tool.css">
+</head>
+
+<body>
+<!--ARRIBA-->
+  <div class="zones solo tool">
+    <div class="zone zone-b">
+
+      <section class="win">
+        <h1>GadgetScanner<span class="ctrl" aria-hidden="true"><b>_</b><b>&#9633;</b><b>&#10005;</b></span></h1>
+        <div class="body">
+          <div class="migas"><a href="/en/">Home</a> / <a href="/en/proyectos/">Projects</a> / GadgetScanner</div>
+          <p style="margin:6px 0 0">Paste the gadgets from whatever tool you use, all together even if they come from several
+            DLLs, and filter like with a Ctrl+F: whatever does not match disappears. One click on a gadget copies its address.</p>
+        </div>
+      </section>
+
+      <section class="win">
+        <h2>Gadgets<span class="ctrl" aria-hidden="true"><b>_</b><b>&#9633;</b><b>&#10005;</b></span></h2>
+        <div class="body">
+          <div class="cabecera">
+            <b>ROPgadget · rp++ · ropper · mona · radare2 · pwntools</b>
+            <span class="mandos">
+              <span class="chunk-tag tag-info" id="fmtTag">-</span>
+              <button class="btn" id="clearBtn">Clear</button>
+            </span>
+          </div>
+          <textarea id="gadInput" class="mono" spellcheck="false" autocomplete="off"
+            placeholder="0x08049022 : pop ebx ; ret"></textarea>
+        </div>
+      </section>
+
+      <section class="win">
+        <h2>Filter<span class="ctrl" aria-hidden="true"><b>_</b><b>&#9633;</b><b>&#10005;</b></span></h2>
+        <div class="body">
+          <div class="barra gs-barra">
+            <div class="campo ancho">
+              <label for="q">Search</label>
+              <input type="text" class="mono" id="q" placeholder="pop eax ; ret" spellcheck="false" autocomplete="off"
+                title="plain text, or /regex/ between slashes">
+            </div>
+            <div class="campo">
+              <label for="sit">Situation</label>
+              <select id="sit"></select>
+            </div>
+            <div class="campo">
+              <label for="reg">Register</label>
+              <select id="reg"></select>
+            </div>
+            <div class="campo">
+              <label for="bad">Bad chars</label>
+              <input type="text" class="mono" id="bad" placeholder="00 0a 0d" spellcheck="false" autocomplete="off">
+            </div>
+          </div>
+
+          <div class="cabecera gs-cab">
+            <b>Result</b>
+            <span class="mandos"><span id="cuenta">0 / 0</span></span>
+          </div>
+          <div class="gs-lista" id="lista"><div class="gs-alto" id="alto"></div></div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+<!--ABAJO:GadgetScanner-->
+<script type="module" src="js/app.js"></script>
+</body>
+
+</html>

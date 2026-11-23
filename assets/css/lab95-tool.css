@@ -1,4 +1,4 @@
-/* Las herramientas sueltas (ShellCrafter, Endian Converter y BadCharTsunami)
+/* Las herramientas sueltas (ShellCrafter, Endian Converter, BadCharTsunami y GadgetScanner)
    sobre el mismo chrome que el resto del sitio. Aqui solo van los controles y las
    salidas: las ventanas, la banda y la barra de tareas salen de lab95.css. */
 
@@ -327,6 +327,68 @@
   box-shadow: inset 1px 1px 0 var(--face-lt), inset -1px -1px 0 var(--face-dk);
 }
 
+/* ------------------------------------------------ GadgetScanner */
+
+#gadInput {
+  width: 100%;
+  height: 140px;
+  resize: vertical;
+  white-space: pre;
+  overflow-wrap: normal;
+  overflow-x: auto;
+}
+
+.gs-cab { margin-top: 10px; }
+
+/* Campos y desplegables a la misma altura, para que las etiquetas queden en fila */
+.gs-barra input[type="text"],
+.gs-barra select { box-sizing: border-box; height: 23px; }
+.tool select:disabled { color: var(--dim); }
+
+/* La lista solo pinta las filas que se ven: el contenedor hace scroll y dentro
+   hay un bloque tan alto como todas las filas, con las visibles colocadas a mano */
+.gs-lista {
+  height: 62vh;
+  min-height: 160px;
+  overflow: auto;
+  background: var(--field);
+  font-family: var(--mono);
+  font-size: 12px;
+  box-shadow:
+    inset  1px  1px 0 var(--face-dker),
+    inset -1px -1px 0 var(--face-lt),
+    inset  2px  2px 0 var(--face-dk),
+    inset -2px -2px 0 var(--face);
+}
+.gs-alto { position: relative; }
+.gs-fila {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 0 6px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.gs-fila.impar { background: rgba(0, 0, 0, .035); }
+.gs-fila:hover { background: rgba(0, 0, 130, .09); }
+.gs-vacia { cursor: default; }
+.gs-vacia:hover { background: none; }
+.gs-dir { flex: 0 0 auto; color: var(--dim); min-width: 10ch; }
+.gs-copiado { color: var(--ok); font-weight: bold; }
+.gs-ins { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.gs-sep { color: var(--dim); }
+.gs-mod { flex: 0 0 auto; color: var(--dim); font-size: 11px; font-family: var(--font); }
+.gs-fila .chunk-tag { flex: 0 0 auto; }
+
+/* Lo que se busca, resaltado como lo resaltaba el buscar de Windows */
+.gs-ins mark { background: #ffff80; color: inherit; }
+/* La instruccion que hace lo que pide la situacion va subrayada */
+.gs-clave { font-weight: normal; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 2px; }
+
 /* ------------------------------------------------------------- movil */
 
 @media (max-width: 940px) {
@@ -341,4 +403,5 @@
   .celda { font-size: 9px; }
   .mcab { font-size: 9px; }
   .inc-byte { min-width: 68px; }
+  .gs-mod { display: none; }
 }

@@ -1,5 +1,18 @@
 [
   {
+    "title": "GadgetScanner",
+    "date": "2026-11-23",
+    "tags": [
+      "rop",
+      "pwn",
+      "tool"
+    ],
+    "url": "/proyectos/gadgetscanner/",
+    "target": "_blank",
+    "slug": "gadgetscanner",
+    "words": 0
+  },
+  {
     "title": "BadCharTsunami",
     "date": "2026-10-09",
     "tags": [

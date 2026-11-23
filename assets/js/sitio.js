@@ -133,7 +133,7 @@
          cambiar solo el interior de .page, asi que se cargan enteras. Igual los
          ficheros sueltos. */
       if (/^\/assets\//.test(a.pathname)) return;
-      if (/^\/(en\/)?proyectos\/(shellcrafter|endian)\//.test(a.pathname)) return;
+      if (/^\/(en\/)?proyectos\/(shellcrafter|endian|badchartsunami|gadgetscanner)\//.test(a.pathname)) return;
       if (/\.(xml|txt|json|png|jpe?g|gif|pdf)$/.test(a.pathname)) return;
       if (a.pathname === location.pathname) { e.preventDefault(); window.scrollTo(0, 0); return; }
       e.preventDefault();
