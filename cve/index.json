@@ -1,5 +1,53 @@
 [
   {
+    "title": "Autodesk AutoCAD CVE-2026-84855",
+    "date": "2026-11-24",
+    "tags": [
+      "autodesk",
+      "autocad",
+      "heap overflow",
+      "dgn"
+    ],
+    "slug": "Autodesk AutoCAD CVE-2026-84855",
+    "words": 181
+  },
+  {
+    "title": "Autodesk AutoCAD CVE-2026-85646",
+    "date": "2026-11-24",
+    "tags": [
+      "autodesk",
+      "autocad",
+      "heap overflow",
+      "dwf"
+    ],
+    "slug": "Autodesk AutoCAD CVE-2026-85646",
+    "words": 181
+  },
+  {
+    "title": "Autodesk AutoCAD CVE-2026-85647",
+    "date": "2026-11-24",
+    "tags": [
+      "autodesk",
+      "autocad",
+      "heap overflow",
+      "dwg"
+    ],
+    "slug": "Autodesk AutoCAD CVE-2026-85647",
+    "words": 181
+  },
+  {
+    "title": "Autodesk AutoCAD CVE-2026-85648",
+    "date": "2026-11-24",
+    "tags": [
+      "autodesk",
+      "autocad",
+      "heap overflow",
+      "dds"
+    ],
+    "slug": "Autodesk AutoCAD CVE-2026-85648",
+    "words": 181
+  },
+  {
     "title": "SumatraPDFreader CVE-2026-23951",
     "date": "2026-01-23",
     "tags": [
