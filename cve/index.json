@@ -1,5 +1,41 @@
 [
   {
+    "title": "SOLIDWORKS eDrawings CVE-2026-135196",
+    "date": "2026-12-17",
+    "tags": [
+      "solidworks",
+      "edrawings",
+      "array index validation",
+      "eprt"
+    ],
+    "slug": "SOLIDWORKS eDrawings CVE-2026-135196",
+    "words": 127
+  },
+  {
+    "title": "SOLIDWORKS eDrawings CVE-2026-135197",
+    "date": "2026-12-17",
+    "tags": [
+      "solidworks",
+      "edrawings",
+      "out-of-bounds write",
+      "easm"
+    ],
+    "slug": "SOLIDWORKS eDrawings CVE-2026-135197",
+    "words": 125
+  },
+  {
+    "title": "SOLIDWORKS eDrawings CVE-2026-135198",
+    "date": "2026-12-17",
+    "tags": [
+      "solidworks",
+      "edrawings",
+      "out-of-bounds write",
+      "eprt"
+    ],
+    "slug": "SOLIDWORKS eDrawings CVE-2026-135198",
+    "words": 124
+  },
+  {
     "title": "Autodesk AutoCAD CVE-2026-84855",
     "date": "2026-11-24",
     "tags": [
