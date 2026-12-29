@@ -80,6 +80,7 @@ const AMIGOS = [
   { nombre: 'FOUEN', url: 'https://fouen.blogspot.com/', img: '/assets/img/amigo-fouen.png' },
   { nombre: 'D3B0',  url: 'https://d3bo.eu/',            img: '/assets/img/amigo-d3b0.png' },
   { nombre: 'MARC',  url: 'https://m2rc.net/',           img: '/assets/img/amigo-marc.png' },
+  { nombre: 'GUCHI', url: 'https://blog.guchi.dev/',   img: '/assets/img/amigo-guchi.png' },
 ];
 
 /* Cada seccion con su color, que es el mismo del cuadradito del indice.
